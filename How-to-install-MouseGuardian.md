@@ -1,0 +1,1 @@
+You can download an installer package for MouseGuardian here or compilate your own build from the source code.
